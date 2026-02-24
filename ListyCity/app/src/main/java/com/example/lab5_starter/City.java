@@ -7,6 +7,7 @@ public class City implements Serializable {
 
     // attributes
     private String name;
+    private String id;
     private String province;
 
     // constructor
@@ -18,6 +19,8 @@ public class City implements Serializable {
     public String getProvince() {
         return province;
     }
+    public String getId() { return id; }
+    public void setId(String id) { this.id = id; }
 
     public void setProvince(String province) {
         this.province = province;
